@@ -1,0 +1,8 @@
+# No third-party dependencies — the solution uses only the Python standard library.
+# Python >= 3.10 is required for the `X | Y` union type hint syntax.
+#
+# To verify your Python version:
+#   python --version
+#
+# Optional: install a virtual environment manager
+# virtualenv>=20.0  (recommended for isolation)

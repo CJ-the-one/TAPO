@@ -1,0 +1,41 @@
+Display Name,Email,Department,Job Title,Account Enabled,Last Sign-In Date
+Alice Mwangi,alice.mwangi@mkopa.com,Engineering,Software Engineer,True,2025-10-15
+Brian Otieno,brian.otieno@mkopa.com,Engineering,DevOps Engineer,True,2026-04-20
+Carol Njeri,carol.njeri@mkopa.com,Finance,Financial Analyst,True,2025-09-01
+David Kamau,david.kamau@mkopa.com,Finance,Accounts Payable,False,2025-07-30
+Esther Akinyi,esther.akinyi@mkopa.com,HR,HR Business Partner,True,2026-03-10
+Frank Odhiambo,frank.odhiambo@mkopa.com,HR,Talent Acquisition,True,2024-12-01
+Grace Wanjiku,grace.wanjiku@mkopa.com,Sales,Sales Executive,True,2025-08-22
+Henry Mutua,henry.mutua@mkopa.com,Sales,Regional Manager,False,2025-06-15
+Irene Chebet,irene.chebet@mkopa.com,Customer Support,Support Specialist,True,2026-02-28
+James Ouma,james.ouma@mkopa.com,Customer Support,Team Lead,True,2025-11-05
+Karen Wairimu,karen.wairimu@mkopa.com,Engineering,QA Engineer,False,2025-07-01
+Liam Kipchoge,liam.kipchoge@mkopa.com,Marketing,Digital Marketer,True,2026-04-30
+Mary Adhiambo,mary.adhiambo@mkopa.com,Marketing,Brand Manager,True,2025-10-01
+Nathan Gitau,nathan.gitau@mkopa.com,Operations,Operations Analyst,True,2025-09-18
+Olive Kerubo,olive.kerubo@mkopa.com,Operations,Logistics Coordinator,False,2025-05-20
+Peter Ndegwa,peter.ndegwa@mkopa.com,Engineering,Backend Developer,True,2026-01-15
+Queen Anyango,queen.anyango@mkopa.com,Finance,Budget Analyst,True,2026-03-25
+Robert Maina,robert.maina@mkopa.com,Sales,Sales Development Rep,True,2025-08-01
+Sandra Atieno,sandra.atieno@mkopa.com,HR,People Operations,False,2024-11-10
+Tom Kiprotich,tom.kiprotich@mkopa.com,IT,Systems Administrator,True,2025-12-20
+Uma Wambui,uma.wambui@mkopa.com,IT,Network Engineer,True,2026-05-01
+Victor Ochieng,victor.ochieng@mkopa.com,Customer Support,Support Agent,True,2025-10-30
+Winnie Njoroge,winnie.njoroge@mkopa.com,Operations,Supply Chain Analyst,True,2025-06-01
+Xavier Kamotho,xavier.kamotho@mkopa.com,Marketing,Content Creator,False,2025-04-15
+Yvonne Apiyo,yvonne.apiyo@mkopa.com,Finance,Tax Analyst,True,
+Zachary Mwenda,zachary.mwenda@mkopa.com,Engineering,Data Engineer,True,2026-02-10
+Amina Hassan,amina.hassan@mkopa.com,Sales,Account Manager,True,2025-09-05
+Boniface Owino,boniface.owino@mkopa.com,HR,Training Coordinator,True,2025-07-22
+Cynthia Karanja,cynthia.karanja@mkopa.com,IT,IT Support,False,2025-03-10
+Dennis Muturi,dennis.muturi@mkopa.com,Operations,Fleet Coordinator,True,2026-04-05
+Eunice Njuguna,eunice.njuguna@mkopa.com,Engineering,Frontend Developer,True,2025-10-28
+Felicity Awino,felicity.awino@mkopa.com,Marketing,PR Specialist,True,2025-05-30
+George Mbugua,george.mbugua@mkopa.com,Finance,Senior Accountant,False,2025-08-10
+Hannah Koech,hannah.koech@mkopa.com,Customer Support,QA Reviewer,True,2026-01-20
+Isaac Waweru,isaac.waweru@mkopa.com,Sales,Territory Manager,True,2025-11-15
+Janet Auma,janet.auma@mkopa.com,IT,Cloud Engineer,True,2026-03-30
+Kevin Rono,kevin.rono@mkopa.com,HR,Compensation Analyst,True,2025-08-18
+Lucy Mwende,lucy.mwende@mkopa.com,Operations,Project Coordinator,True,2025-07-05
+Michael Ng'ang'a,michael.nganga@mkopa.com,Engineering,ML Engineer,True,2026-04-15
+Nancy Oloo,nancy.oloo@mkopa.com,Marketing,SEO Specialist,False,2025-06-20
